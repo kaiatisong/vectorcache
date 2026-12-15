@@ -36,6 +36,24 @@ void swap_values() {
     (void)b;
 }
 
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
 extern "C" int cobalt_signal();
 extern "C" void ivory_summit();
 extern "C" void lunar_ember();
@@ -46,8 +64,11 @@ int main() {
     merge_text();
     small_factorial();
     swap_values();
+    pick_max();
+    center_digit();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
