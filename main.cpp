@@ -27,14 +27,6 @@ void small_factorial() {
     (void)result;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void swap_values() {
     int a = 5, b = 11;
     int tmp = a;
@@ -53,10 +45,10 @@ int main() {
     product_range();
     merge_text();
     small_factorial();
-    pick_max();
     swap_values();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
 }
