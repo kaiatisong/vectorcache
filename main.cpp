@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void product_range() {
-    int acc = 1;
-    for (int i = 1; i <= 5; ++i) acc *= i;
-    (void)acc;
-}
-
 void merge_text() {
     std::string a = "quiet";
     std::string b = "stone";
@@ -38,12 +32,12 @@ extern "C" void ivory_summit();
 extern "C" void lunar_ember();
 
 int main() {
-    product_range();
     merge_text();
     swap_values();
     center_digit();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
