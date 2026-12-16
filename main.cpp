@@ -27,6 +27,19 @@ void center_digit() {
     (void)center;
 }
 
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int cobalt_signal();
 extern "C" void ivory_summit();
 extern "C" void lunar_ember();
@@ -35,8 +48,11 @@ int main() {
     merge_text();
     swap_values();
     center_digit();
+    factorial_sum();
+    product_range();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
