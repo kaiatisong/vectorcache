@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void product_range() {
     int acc = 1;
     for (int i = 1; i <= 5; ++i) acc *= i;
@@ -19,12 +12,6 @@ void merge_text() {
     std::string b = "stone";
     std::string joined = a + "_" + b;
     (void)joined;
-}
-
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
 }
 
 void swap_values() {
@@ -51,14 +38,13 @@ extern "C" void ivory_summit();
 extern "C" void lunar_ember();
 
 int main() {
-    factorial_sum();
     product_range();
     merge_text();
-    small_factorial();
     swap_values();
     center_digit();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
