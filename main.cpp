@@ -46,14 +46,6 @@ void small_factorial() {
     (void)result;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 extern "C" int cobalt_signal();
 extern "C" void ivory_summit();
 extern "C" void lunar_ember();
@@ -65,9 +57,9 @@ int main() {
     factorial_sum();
     product_range();
     small_factorial();
-    pick_max();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
