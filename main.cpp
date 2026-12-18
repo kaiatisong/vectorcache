@@ -33,23 +33,10 @@ void product_range() {
     (void)acc;
 }
 
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
     while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
-}
-
-void leading_zeros() {
-    unsigned int n = 0b000101u;
-    int zeros = 0;
-    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
     (void)zeros;
 }
 
@@ -62,11 +49,10 @@ int main() {
     swap_values();
     center_digit();
     product_range();
-    small_factorial();
     count_zeros();
-    leading_zeros();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
