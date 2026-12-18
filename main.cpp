@@ -27,13 +27,6 @@ void center_digit() {
     (void)center;
 }
 
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void product_range() {
     int acc = 1;
     for (int i = 1; i <= 5; ++i) acc *= i;
@@ -53,14 +46,6 @@ void count_zeros() {
     (void)zeros;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void leading_zeros() {
     unsigned int n = 0b000101u;
     int zeros = 0;
@@ -76,14 +61,13 @@ int main() {
     merge_text();
     swap_values();
     center_digit();
-    factorial_sum();
     product_range();
     small_factorial();
     count_zeros();
-    pick_max();
     leading_zeros();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
