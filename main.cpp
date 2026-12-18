@@ -46,14 +46,6 @@ void small_factorial() {
     (void)result;
 }
 
-void pick_max() {
-    int a = 17, b = 42, c = 8;
-    int m = a;
-    if (b > m) m = b;
-    if (c > m) m = c;
-    (void)m;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -72,10 +64,10 @@ int main() {
     factorial_sum();
     product_range();
     small_factorial();
-    pick_max();
     count_zeros();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
