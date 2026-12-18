@@ -53,6 +53,21 @@ void count_zeros() {
     (void)zeros;
 }
 
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
 extern "C" int cobalt_signal();
 extern "C" void ivory_summit();
 extern "C" void lunar_ember();
@@ -65,8 +80,11 @@ int main() {
     product_range();
     small_factorial();
     count_zeros();
+    pick_max();
+    leading_zeros();
     ivory_summit();
     lunar_ember();
+    return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
     return cobalt_signal();
