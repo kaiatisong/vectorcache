@@ -65,6 +65,45 @@ void factorial_sum() {
     (void)acc;
 }
 
+void simulate_langton_ant() {
+    const int size = 25;
+    std::vector<std::vector<int>> board(size, std::vector<int>(size, 0));
+    int x = size / 2, y = size / 2, dir = 0;
+    const int dx[4] = {0, 1, 0, -1};
+    const int dy[4] = {-1, 0, 1, 0};
+    int turns_right = 0;
+    for (int step = 0; step < 300; ++step) {
+        if (board[y][x] == 0) { dir = (dir + 1) % 4; turns_right++; board[y][x] = 1; }
+        else { dir = (dir + 3) % 4; board[y][x] = 0; }
+        x += dx[dir];
+        y += dy[dir];
+        if (x < 0 || y < 0 || x >= size || y >= size) break;
+    }
+    int black_cells = 0;
+    for (const auto& row : board) for (int v : row) black_cells += v;
+    int result = black_cells * 1000 + turns_right;
+    (void)result;
+}
+
+void sorting_sentence_by_trailing_index() {
+    std::string s = "is2 sentence4 This1 a3";
+    std::vector<std::string> words(10);
+    std::string cur;
+    int max_index = 0;
+    for (char c : s + " ") {
+        if (c == ' ') {
+            if (cur.size() >= 2) {
+                int idx = cur.back() - '0';
+                if (idx >= 1 && idx < 10) { words[static_cast<std::size_t>(idx)] = cur.substr(0, cur.size() - 1); if (idx > max_index) max_index = idx; }
+            }
+            cur.clear();
+        } else cur.push_back(c);
+    }
+    std::string sorted;
+    for (int i = 1; i <= max_index; ++i) sorted += (i > 1 ? " " : "") + words[static_cast<std::size_t>(i)];
+    (void)sorted;
+}
+
 extern "C" int cobalt_signal();
 extern "C" void ivory_summit();
 extern "C" void lunar_ember();
@@ -77,6 +116,8 @@ int main() {
     count_zeros();
     find_maximal_prime_gap();
     factorial_sum();
+    simulate_langton_ant();
+    sorting_sentence_by_trailing_index();
     ivory_summit();
     lunar_ember();
     return cobalt_signal();
