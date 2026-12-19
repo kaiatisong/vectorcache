@@ -104,6 +104,40 @@ void sorting_sentence_by_trailing_index() {
     (void)sorted;
 }
 
+void test_point_inside_triangle() {
+    long long tx[3] = {0, 8, 0};
+    long long ty[3] = {0, 0, 6};
+    long long px = 2, py = 2;
+    int positive = 0, negative = 0;
+    for (int i = 0; i < 3; ++i) {
+        int j = (i + 1) % 3;
+        long long cross = (tx[j] - tx[i]) * (py - ty[i]) - (ty[j] - ty[i]) * (px - tx[i]);
+        if (cross > 0) ++positive;
+        if (cross < 0) ++negative;
+    }
+    bool inside = positive == 0 || negative == 0;
+    int result = inside ? 1 : 0;
+    (void)result;
+}
+
+void fit_linear_regression_intercept() {
+    double xs[] = {1, 2, 3, 4, 5, 6, 7};
+    double ys[] = {3.1, 4.9, 7.2, 8.8, 11.0, 13.1, 14.9};
+    int n = 7;
+    double mean_x = 0.0, mean_y = 0.0;
+    for (int i = 0; i < n; ++i) { mean_x += xs[i]; mean_y += ys[i]; }
+    mean_x /= n;
+    mean_y /= n;
+    double num = 0.0, den = 0.0;
+    for (int i = 0; i < n; ++i) {
+        num += (xs[i] - mean_x) * (ys[i] - mean_y);
+        den += (xs[i] - mean_x) * (xs[i] - mean_x);
+    }
+    double slope = den != 0.0 ? num / den : 0.0;
+    double intercept = mean_y - slope * mean_x;
+    (void)intercept;
+}
+
 extern "C" int cobalt_signal();
 extern "C" void ivory_summit();
 extern "C" void lunar_ember();
@@ -118,6 +152,8 @@ int main() {
     factorial_sum();
     simulate_langton_ant();
     sorting_sentence_by_trailing_index();
+    test_point_inside_triangle();
+    fit_linear_regression_intercept();
     ivory_summit();
     lunar_ember();
     return cobalt_signal();
